@@ -18,3 +18,7 @@ New comic candidates: Kissmanga.in, Manga District, MangaGeko, MangaFox, Mangahe
 Keep “Show 18+ sources & extensions” enabled if you want to see restricted sources. HTTP source requests require an updated app and explicit default-off opt-in; repository and extension artifact downloads remain HTTPS-only. The current release has HTTPS source bases.
 
 These are JavaScript packages, not native APKs. Trust scripts only from a publisher you choose. Apache-2.0 source credits and pinned commits are in `NOTICE.json`; artifact integrity is listed in `manifest.json`. Checksums are not publisher signatures.
+
+## Device regression update
+
+The current candidate update includes canonical Asura public paths, Comic Asura semantic detail parsing, MangaFox/Mangahere HTTPS normalization, duplicate MangaBox chapter filtering, ToonTop image Referer and Movies Mod rate-limit handling. Rebuild the local Android/iOS hosts for the accompanying runtime, URL validation, database, image and layout fixes. Physical-device acceptance is pending; remaining HTTP denials are not certified fixed by fixtures.
