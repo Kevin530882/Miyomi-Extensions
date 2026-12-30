@@ -1,5 +1,7 @@
 # Miyomi Extensions
 
+Updated hosts show **103 extension packages containing 273 source variants**. Multi-language packages follow their original upstream package membership: MyReadingManga is one install row with 32 language sources. Refresh the feeds after rebuilding both apps. AnimeNexus external captions and ChineseAnime fMP4 master playlists are enabled for the updated hosts; live playback and remaining site 403s still need device acceptance.
+
 Shared JavaScript extension candidates for Miyomi Android and iOS.
 
 Add the matching repository URL in the app, then install sources from Browse → Extensions:
